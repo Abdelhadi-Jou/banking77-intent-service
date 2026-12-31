@@ -1,0 +1,59 @@
+{
+  "export_method": "torch.onnx.export (TorchScript exporter)",
+  "export_time_s": 1.7,
+  "quantization_time_s": 2.2,
+  "pytorch_fp32_test_accuracy": 0.9136,
+  "pytorch_fp32_test_macro_f1": 0.9134,
+  "pytorch_model_size_mb": 268.1,
+  "onnx_fp32_size_mb": 268.2,
+  "onnx_int8_size_mb": 67.4,
+  "size_change_pct": -74.9,
+  "onnx_fp32_test_accuracy": 0.9136,
+  "onnx_fp32_test_macro_f1": 0.9134,
+  "onnx_int8_test_accuracy": 0.9088,
+  "onnx_int8_test_macro_f1": 0.9088,
+  "accuracy_change_points": -0.49,
+  "macro_f1_change_points": -0.46,
+  "int8_same_prediction_as_fp32_pct": 97.66,
+  "tokenizer_mismatches": 0,
+  "tokenizer_checked": 3080,
+  "benchmark": {
+    "fp32_1thread": {
+      "threads": 1,
+      "runs": 300,
+      "mean_ms": 14.0,
+      "median_ms": 13.58,
+      "p95_ms": 22.32,
+      "rss_mb": 393,
+      "peak_ram_mb": 480
+    },
+    "fp32_4thread": {
+      "threads": 4,
+      "runs": 300,
+      "mean_ms": 6.51,
+      "median_ms": 6.14,
+      "p95_ms": 9.26,
+      "rss_mb": 394,
+      "peak_ram_mb": 481
+    },
+    "int8_1thread": {
+      "threads": 1,
+      "runs": 300,
+      "mean_ms": 4.78,
+      "median_ms": 4.32,
+      "p95_ms": 7.87,
+      "rss_mb": 196,
+      "peak_ram_mb": 210
+    },
+    "int8_4thread": {
+      "threads": 4,
+      "runs": 300,
+      "mean_ms": 2.6,
+      "median_ms": 2.45,
+      "p95_ms": 3.79,
+      "rss_mb": 197,
+      "peak_ram_mb": 211
+    }
+  },
+  "latency_change_4threads_pct": -60.1
+}
