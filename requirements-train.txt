@@ -1,0 +1,9 @@
+datasets
+transformers
+accelerate
+scikit-learn
+pandas
+matplotlib
+psutil
+onnx
+onnxruntime
