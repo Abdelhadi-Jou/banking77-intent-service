@@ -1,0 +1,38 @@
+[
+  {
+    "setting": "1 worker(s), 2 ORT threads each",
+    "requests": 500,
+    "concurrency": 4,
+    "errors": 0,
+    "mean_ms": 20.1,
+    "median_ms": 18.3,
+    "p95_ms": 29.2,
+    "p99_ms": 30.9,
+    "throughput_rps": 198.3,
+    "peak_memory_mib": 172
+  },
+  {
+    "setting": "2 worker(s), 2 ORT threads each",
+    "requests": 500,
+    "concurrency": 4,
+    "errors": 0,
+    "mean_ms": 14.7,
+    "median_ms": 12.7,
+    "p95_ms": 27.6,
+    "p99_ms": 30.3,
+    "throughput_rps": 270.1,
+    "peak_memory_mib": 320
+  },
+  {
+    "setting": "4 worker(s), 2 ORT threads each",
+    "requests": 500,
+    "concurrency": 4,
+    "errors": 0,
+    "mean_ms": 12.3,
+    "median_ms": 8.6,
+    "p95_ms": 29.6,
+    "p99_ms": 32.0,
+    "throughput_rps": 324.2,
+    "peak_memory_mib": 616
+  }
+]

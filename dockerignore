@@ -1,0 +1,19 @@
+# keep the build context small: only app/, requirements-serve.txt and 3 model files are needed
+.venv
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+data
+results
+docs
+tests
+src
+scripts
+hf_upload
+requirements-train.txt
+models/distilbert_banking77
+models/baseline.joblib
+models/onnx/model_fp32.onnx
+*.md
