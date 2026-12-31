@@ -1,0 +1,19 @@
+{
+  "train_rows": 8932,
+  "val_rows": 993,
+  "test_rows": 3080,
+  "classes": 77,
+  "removed_dup_in_train": 31,
+  "removed_exact_test_copies": 25,
+  "removed_near_test_copies": 22,
+  "best_C": 10,
+  "val_macro_f1": 0.8873,
+  "test_accuracy": 0.8906,
+  "test_macro_f1": 0.8907,
+  "best_fit_time_s": 6.7,
+  "total_search_time_s": 21.3,
+  "avg_chars": 59.5,
+  "avg_words": 11.9,
+  "peak_rss_mb": 218,
+  "start_rss_mb": 162
+}
